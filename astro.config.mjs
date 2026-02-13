@@ -9,7 +9,7 @@ export default defineConfig({
   },
   //Deploy normal project
   base: '/project-486/',
-  site: 'https://dominicnikolai.github.io/project-486/'
+  site: 'https://dominicnikolai.github.io/project-486/',
 
   //Deploy 20 Projects
   // base: '/20-projects-with-css/',
